@@ -1,0 +1,44 @@
+# Build
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# NuGet
+packages/
+*.nupkg
+
+# Publish
+publish/
+
+# Test Results
+TestResults/
+
+# Coverage
+coverage/
+coverage.xml
+
+# EF Core
+*.dbmdl
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# OneDrive
+*.tmp
+
+# Arquivos locais de configuração
+appsettings.Development.json
